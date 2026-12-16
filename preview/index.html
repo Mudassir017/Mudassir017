@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mudassir017 — GitHub Profile README Preview</title>
+  <style>
+    :root {
+      --ui-bg: #12090a;
+      --ui-surface: #1e1011;
+      --ui-border: #3a1f22;
+      --ui-text: #fbf3ec;
+      --ui-muted: #b89f9b;
+      --ui-accent: #e1141a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px;
+      background: rgba(18, 9, 10, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--ui-border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--ui-accent);
+      display: inline-block;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 1px solid var(--ui-border);
+      background: var(--ui-surface);
+      color: var(--ui-text);
+      cursor: pointer;
+    }
+
+    button.active {
+      background: var(--ui-accent);
+      border-color: var(--ui-accent);
+      color: #fbf3ec;
+    }
+
+    main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .theme-section {
+      border-radius: 14px;
+      padding: 24px;
+      border: 1px solid;
+    }
+
+    .theme-section.is-light {
+      background: #ffffff;
+      border-color: #d0d7de;
+      color: #1f2328;
+    }
+
+    .theme-section.is-dark {
+      background: #0d1117;
+      border-color: #30363d;
+      color: #e6edf3;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid currentColor;
+      border-bottom-color: rgba(128, 128, 128, 0.25);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .readme-frame {
+      max-width: 1012px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .row-full img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .row-half {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px 2%;
+    }
+
+    .row-half > img,
+    .row-half > a {
+      width: 49%;
+      display: block;
+    }
+
+    .row-half > a img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .row-social {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px 2%;
+    }
+
+    .row-social > a {
+      width: 23%;
+      display: block;
+    }
+
+    .row-social > a img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+
+    a:hover {
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 720px) {
+      .row-half > img,
+      .row-half > a {
+        width: 100%;
+      }
+      .row-social > a {
+        width: 48%;
+      }
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>Mudassir017 · Animated SVG GitHub Profile Preview</span>
+    </div>
+    <div class="controls">
+      <button type="button" data-mode="both" class="active">Both Themes</button>
+      <button type="button" data-mode="light">Light Theme Only</button>
+      <button type="button" data-mode="dark">Dark Theme Only</button>
+    </div>
+  </header>
+
+  <main id="preview-root"></main>
+
+  <script>
+    const cacheBust = Date.now();
+    const cardsRoot = '../profile/cards';
+
+    const projects = [
+      {
+        id: 'wearora',
+        name: 'Wearora',
+        url: 'https://github.com/Mudassir017/Wearora-SpringBoot',
+      },
+      {
+        id: 'hungrify',
+        name: 'Hungrify',
+        url: 'https://github.com/Mudassir017/Hungrify',
+      },
+      {
+        id: 'voicebill',
+        name: 'VoiceBill',
+        url: 'https://github.com/Mudassir017/VoiceBill',
+      },
+      {
+        id: 'splitit',
+        name: 'SplitIt',
+        url: 'https://github.com/Mudassir017/SplitIt',
+      },
+    ];
+
+    const socials = [
+      { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/mudasssssir_/' },
+      { id: 'github', label: 'GitHub', url: 'https://github.com/Mudassir017' },
+      { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/nezamul-haque' },
+      { id: 'email', label: 'Email', url: '../profile/config.json' },
+    ];
+
+    function imgSrc(name, theme) {
+      return `${cardsRoot}/${name}-${theme}.svg?v=${cacheBust}`;
+    }
+
+    function renderThemeSection(theme) {
+      const label = theme === 'light' ? 'GitHub Light Mode Simulation' : 'GitHub Dark Mode Simulation';
+      return `
+        <section class="theme-section is-${theme}" data-theme-panel="${theme}">
+          <div class="section-header">
+            <span>${label}</span>
+            <span>README.md Layout (1012px GitHub Container)</span>
+          </div>
+          <div class="readme-frame">
+            <div class="row-full">
+              <img src="${imgSrc('header', theme)}" alt="Nezamul Haque Header Card (${theme})" />
+            </div>
+            <div class="row-full">
+              <img src="${imgSrc('about', theme)}" alt="About Me Git Commit Log (${theme})" />
+            </div>
+            <div class="row-full">
+              <img src="${imgSrc('tech-stack', theme)}" alt="Technology Stack (${theme})" />
+            </div>
+            <div class="row-half">
+              <img src="${imgSrc('stats', theme)}" alt="GitHub Statistics (${theme})" />
+              <img src="${imgSrc('languages', theme)}" alt="Programming Languages (${theme})" />
+            </div>
+            <div class="row-full">
+              <img src="${imgSrc('streak', theme)}" alt="Contribution Streak (${theme})" />
+            </div>
+            <div class="row-full">
+              <img src="${imgSrc('projects-heading', theme)}" alt="Featured Projects Heading (${theme})" />
+            </div>
+            <div class="row-half">
+              ${projects
+                .slice(0, 2)
+                .map(
+                  (p) =>
+                    `<a href="${p.url}" target="_blank" rel="noreferrer"><img src="${imgSrc('project-' + p.id, theme)}" alt="${p.name} Project Card (${theme})" /></a>`
+                )
+                .join('')}
+            </div>
+            <div class="row-half">
+              ${projects
+                .slice(2, 4)
+                .map(
+                  (p) =>
+                    `<a href="${p.url}" target="_blank" rel="noreferrer"><img src="${imgSrc('project-' + p.id, theme)}" alt="${p.name} Project Card (${theme})" /></a>`
+                )
+                .join('')}
+            </div>
+            <div class="row-social">
+              ${socials
+                .map(
+                  (s) =>
+                    `<a href="${s.url}" target="_blank" rel="noreferrer"><img src="${imgSrc('social-' + s.id, theme)}" alt="${s.label} Social Button (${theme})" /></a>`
+                )
+                .join('')}
+            </div>
+            <div class="row-full">
+              <img src="${imgSrc('footer', theme)}" alt="Terminal Footer (${theme})" />
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    const root = document.getElementById('preview-root');
+    root.innerHTML = renderThemeSection('light') + renderThemeSection('dark');
+
+    const buttons = document.querySelectorAll('.controls button');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const mode = btn.getAttribute('data-mode');
+        const lightPanel = document.querySelector('[data-theme-panel="light"]');
+        const darkPanel = document.querySelector('[data-theme-panel="dark"]');
+        lightPanel.classList.toggle('hidden', mode === 'dark');
+        darkPanel.classList.toggle('hidden', mode === 'light');
+      });
+    });
+  </script>
+</body>
+</html>

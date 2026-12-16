@@ -1,0 +1,185 @@
+{
+  "github": {
+    "username": "Mudassir017"
+  },
+  "profile": {
+    "headerName": "Nezamul",
+    "fullName": "Nezamul Haque",
+    "role": "Java Full Stack Developer building modern, scalable web applications and full-stack solutions.",
+    "location": "Bengaluru, India",
+    "avatarPath": "profile/assets/avatar.jpg"
+  },
+  "about": {
+    "heading": "git log --graph --oneline",
+    "branch": "main",
+    "commits": [
+      {
+        "message": "Currently building VoiceBill, a SaaS invoicing application.",
+        "date": "2026-12",
+        "isHead": true
+      },
+      {
+        "message": "Learning advanced JavaScript, Spring Boot, REST APIs, backend architecture and system design.",
+        "date": "2025-11",
+        "isHead": false
+      },
+      {
+        "message": "Recently shipped Wearora and Hungrify, full-stack web application projects.",
+        "date": "2025-06",
+        "isHead": false
+      },
+      {
+        "message": "Started my software development journey in 2024.",
+        "date": "2024-01",
+        "isHead": false
+      }
+    ]
+  },
+  "techStack": {
+    "heading": "Technology Stack",
+    "columns": 8,
+    "items": [
+      { "name": "Java", "slug": "openjdk" },
+      { "name": "JavaScript", "slug": "javascript" },
+      { "name": "React", "slug": "react" },
+      { "name": "Spring Boot", "slug": "springboot" },
+      { "name": "Hibernate", "slug": "hibernate" },
+      { "name": "JDBC", "slug": "jdbc" },
+      { "name": "Servlets", "slug": "servlets" },
+      { "name": "JSP", "slug": "jsp" },
+      { "name": "MySQL", "slug": "mysql" },
+      { "name": "MongoDB", "slug": "mongodb" },
+      { "name": "HTML5", "slug": "html5" },
+      { "name": "CSS3", "slug": "css" },
+      { "name": "Tailwind CSS", "slug": "tailwindcss" },
+      { "name": "Node.js", "slug": "nodedotjs" },
+      { "name": "Express.js", "slug": "express" },
+      { "name": "Git", "slug": "git" },
+      { "name": "GitHub", "slug": "github" },
+      { "name": "Maven", "slug": "apachemaven" }
+    ]
+  },
+  "projects": {
+    "heading": "Featured Projects",
+    "items": [
+      {
+        "id": "wearora",
+        "name": "Wearora",
+        "repo": "Mudassir017/Wearora-SpringBoot",
+        "url": "https://github.com/Mudassir017/Wearora-SpringBoot",
+        "description": "Fashion e-commerce web application featuring product browsing, product details, shopping cart, authentication and checkout.",
+        "primaryLanguage": "Java",
+        "tags": ["Spring Boot", "MySQL", "Hibernate"]
+      },
+      {
+        "id": "hungrify",
+        "name": "Hungrify",
+        "repo": "Mudassir017/Hungrify",
+        "url": "https://github.com/Mudassir017/Hungrify",
+        "description": "Food delivery web application featuring restaurant listings, menu browsing, cart management and order management.",
+        "primaryLanguage": "Java",
+        "tags": ["JDBC", "Servlets", "MySQL"]
+      },
+      {
+        "id": "voicebill",
+        "name": "VoiceBill",
+        "repo": "Mudassir017/VoiceBill",
+        "url": "https://github.com/Mudassir017/VoiceBill",
+        "description": "Smart voice-based billing and invoice management system with voice draft interpretation, PDF export and JWT authentication.",
+        "primaryLanguage": "Java",
+        "tags": ["Spring Boot", "React", "MySQL"]
+      },
+      {
+        "id": "splitit",
+        "name": "SplitIt",
+        "repo": "Mudassir017/SplitIt",
+        "url": "https://github.com/Mudassir017/SplitIt",
+        "description": "Smart group expense splitting platform with flexible split methods, automatic balance calculations and settlement suggestions.",
+        "primaryLanguage": "Java",
+        "tags": ["Spring Boot", "React", "MySQL"]
+      }
+    ]
+  },
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@mudasssssir_",
+      "url": "https://www.instagram.com/mudasssssir_/",
+      "slug": "instagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@Mudassir017",
+      "url": "https://github.com/Mudassir017",
+      "slug": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "nezamul-haque",
+      "url": "https://www.linkedin.com/in/nezamul-haque",
+      "slug": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "Configure in config.json",
+      "address": "",
+      "url": "profile/config.json",
+      "slug": "maildotru"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "result": "Everything up-to-date"
+  },
+  "layout": {
+    "fullWidth": 1280,
+    "halfWidth": 630,
+    "headerHeight": 420,
+    "cardRadius": 14,
+    "squareRadius": 3,
+    "readmePercentages": {
+      "half": "49%",
+      "social": "23%"
+    }
+  },
+  "animation": {
+    "durationSeconds": 12
+  },
+  "themes": {
+    "light": {
+      "name": "light",
+      "background": "#FBF3EC",
+      "surface": "#F6EAE2",
+      "border": "#EAD3CC",
+      "textPrimary": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "accent": "#E1141A",
+      "shades": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F4DCD6", "#F6BFB7", "#F2998F", "#EB6862", "#E1141A", "#B70E14", "#7D080D"]
+    },
+    "dark": {
+      "name": "dark",
+      "background": "#140A0B",
+      "surface": "#1C0F10",
+      "border": "#2E1A1C",
+      "textPrimary": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "accent": "#FF5A5E",
+      "shades": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#24100F", "#471014", "#711117", "#A41319", "#E1141A", "#F43F44", "#FF7B7F"]
+    }
+  },
+  "languageColors": {
+    "Java": "#E1141A",
+    "JavaScript": "#F08A80",
+    "CSS": "#9A0B10",
+    "HTML": "#F7C6BF",
+    "EJS": "#C94A4D",
+    "TypeScript": "#B81D24",
+    "SQL": "#7A5E5A"
+  }
+}
